@@ -1,0 +1,67 @@
+{
+	"info": {
+		"_postman_id": "f7842d18-371b-451d-8f0a-a17425b6e79a",
+		"name": "Internship_Backend_Working",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "50607975",
+		"_collection_link": "https://pratiksingh1227-2925572.postman.co/workspace/Pratik-Singh's-Workspace~a983fbda-0fbf-486b-8586-ed5309176425/collection/50607975-f7842d18-371b-451d-8f0a-a17425b6e79a?action=share&source=collection_link&creator=50607975"
+	},
+	"item": [
+		{
+			"name": "SignUp",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "Login",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "Adding task",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "Get all task",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "Get single task",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "Update task",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "Delete task",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}

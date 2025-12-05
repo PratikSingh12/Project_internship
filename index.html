@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Backend Test UI</title>
+</head>
+<body>
+
+<h2>Signup</h2>
+<input id="name" placeholder="Name"><br><br>
+<input id="email" placeholder="Email"><br><br>
+<input id="password" placeholder="Password" type="password"><br><br>
+<button onclick="signup()">Signup</button>
+
+<hr>
+
+<h2>Login</h2>
+<input id="emailL" placeholder="Email"><br><br>
+<input id="passwordL" placeholder="Password" type="password"><br><br>
+<button onclick="login()">Login</button>
+
+<hr>
+
+<h2>Protected Route</h2>
+<button onclick="profile()">Get Profile</button>
+
+<pre id="output"></pre>
+
+<script>
+const BASE = "http://localhost:5000";
+
+async function signup() {
+  const res = await fetch(`${BASE}/api/users/signup`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      name: document.getElementById("name").value,
+      email: document.getElementById("email").value,
+      password: document.getElementById("password").value
+    })
+  });
+
+  document.getElementById("output").innerText = JSON.stringify(await res.json(), null, 2);
+}
+
+async function login() {
+  const res = await fetch(`${BASE}/api/users/login`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      email: document.getElementById("emailL").value,
+      password: document.getElementById("passwordL").value
+    })
+  });
+
+  document.getElementById("output").innerText = JSON.stringify(await res.json(), null, 2);
+}
+
+async function profile() {
+  const email = document.getElementById("emailL").value;
+
+  const res = await fetch(`${BASE}/api/profile`, {
+    method: "GET",
+    headers: { "email": email }
+  });
+
+  document.getElementById("output").innerText = JSON.stringify(await res.json(), null, 2);
+}
+</script>
+
+</body>
+</html>
